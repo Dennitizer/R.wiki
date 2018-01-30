@@ -18,10 +18,8 @@ identical(o, p)
 # vectors
 codes <- c(italy=380,canada=124,egypt=818)
 
-# or
 codes <- c("italy"=380,"canada"=124,"egypt"=818)
 
-# or
 codes <- c(380,124,818)
 country <- c("italy","canada","egypt")
 names(codes) <- country
@@ -29,7 +27,7 @@ codes
 
 # sequence jump 1
 seq(1,10)
-#or
+
 1:10
 
 # sequence jump 2
